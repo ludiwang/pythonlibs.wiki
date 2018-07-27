@@ -28,6 +28,7 @@ menu1.addMenuEntry(["sub1","Sub menu 1",1,
                     ["show a:cmd1a():cmd","show b:cmd1b():cmd","up:up:menu","exit:exit:menu"]])
 menu1.addMenuEntry(["sub2","Sub menu 2",1,
                     ["show 2a:cmd2a():cmd", "show 2b:cmd2b():cmd","up:up:menu","exit:exit:menu"]])
+
 Step 6: Start menu
 menu1.showMenu()
 while True:
