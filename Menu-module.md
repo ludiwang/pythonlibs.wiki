@@ -53,7 +53,7 @@ has three menu options, all three translate to menu commands.
 
 Following codes add two sub menu entries to allowing running the four functioned defined above. User can also use 'up' command to go a level up in the menu.
 
-`menu1.addMenuEntry(["sub1","Sub menu 1",1,`
+`menu1.add_men_entry(["sub1","Sub menu 1",1,`
 
                     ["run cmd1a:cmd1a():cmd",
                  
@@ -63,7 +63,7 @@ Following codes add two sub menu entries to allowing running the four functioned
      
                     "exit:exit:menu"]])
 
-`menu1.addMenuEntry(["sub2","Sub menu 2",1,`
+`menu1.add_menu_entry(["sub2","Sub menu 2",1,`
 
                     ["run cmd2a:cmd2a():cmd", 
                  
@@ -81,6 +81,6 @@ Now it's time to show the menu, when the user made a choice, run the command cor
 
 `while True:`
 
-    exec(menu1.getChoice())
+    exec(menu1.get_choice())
 
-    menu1.showMenu()
+    menu1.show_menu()
