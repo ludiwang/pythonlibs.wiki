@@ -53,7 +53,7 @@ has three menu options, all three translate to menu commands.
 
 Following codes add two sub menu entries to allowing running the four functioned defined above. User can also use 'up' command to go a level up in the menu.
 
-`menu1.add_men_entry(["sub1","Sub menu 1",1,`
+`menu1.add_menu_entry(["sub1","Sub menu 1",1,`
 
                     ["run cmd1a:cmd1a():cmd",
                  
