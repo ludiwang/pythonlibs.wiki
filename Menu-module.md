@@ -77,7 +77,7 @@ Following codes add two sub menu entries to allowing running the four functioned
 
 Now it's time to show the menu, when the user made a choice, run the command correspond to the choice, and run the menu again.
 
-`menu1.showMenu()`
+`menu1.show_menu()`
 
 `while True:`
 
